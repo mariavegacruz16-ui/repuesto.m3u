@@ -1,0 +1,83 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="DEP | DIRECTV SPORTS HD ARG OP 1" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports",DSPORTS  1 ARG
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/310509.ts
+#EXTINF:-1 tvg-name="DEP | DIRECTV SPORTS 2 SD" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports" xm-ott="{ID}",DSPORTS 2
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/158513.ts
+#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN" xm-ott="{ID}",ESPN 3
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/588139.ts
+#EXTINF:-1 tvg-name="TUD | TUDN MX HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png" group-title="TUDN",TUD | TUDN MX HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/456663.ts
+#EXTINF:-1 tvg-name="TUD | TUDN MEX SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png" group-title="TUDN",TUD | TUDN MEX SD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/218637.ts
+#EXTINF:-1  tvg-name="TUD | TUDN USA HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png" group-title="TUDN" tvg-id="tu.deportes.network.u.s.mx",TUD | TUDN USA HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/185148.ts
+#EXTINF:-1  tvg-name="TUD | TUDN USA FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/1280px-TUDN_Logo.svg.png" group-title="TUDN" tvg-id="tu.deportes.network.mexico.cr",TUD | TUDN USA FHD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/242045.ts
+#EXTINF:-1  tvg-name="DEP | FOX DEPORTES" tvg-logo="http://i.ibb.co/grbk6p1/FOX-Sports.png" group-title="FOX Deportes" tvg-id="fox.deportes.en.espanol.mx",DEP | FOX DEPORTES
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/36396.ts
+#EXTINF:-1 tvg-id="fox.sports.mx" tvg-name="DEP | FOX SPORTS 1 ARG" tvg-logo="http://i.ibb.co/grbk6p1/FOX-Sports.png" group-title="FOX Deportes",DEP | FOX SPORTS 1 ARG
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/158518.ts
+#EXTINF:-1 tvg-name="DEP | FOX SPORTS 1 MEX" tvg-logo="http://i.ibb.co/grbk6p1/FOX-Sports.png" group-title="FOX Deportes" xm-ott="{ID}" tvg-id="foxsports.mx",DEP | FOX SPORTS 1 MEX
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/19632.ts
+#EXTINF:-1 tvg-name="DEP | FOX SPORTS 1 MEX HD" tvg-logo="http://i.ibb.co/grbk6p1/FOX-Sports.png" group-title="FOX Deportes" xm-ott="{ID}" tvg-id="foxsports.mx",DEP | FOX SPORTS 1 MEX HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/198785.ts
+#EXTINF:-1 tvg-name="DEP | FOX SPORTS 2 FHD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="FOX Deportes" xm-ott="{ID}" tvg-id="fox.sports.2.ar",DEP | FOX SPORTS 2 FHD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/186606.ts
+#EXTINF:-1 tvg-name="DEP | FOX SPORTS 2 MEX FHD" tvg-logo="http://i.ibb.co/D7Dbqf8/Fox-Sports-2-Logo.png" group-title="FOX Deportes" xm-ott="{ID}" tvg-id="fox.sports.2.mexico.mx",DEP | FOX SPORTS 2 MEX FHD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/186573.ts
+#EXTINF:-1 tvg-name="DEP | FOX SPORTS 3 FHD" tvg-logo="http://i.ibb.co/grbk6p1/FOX-Sports.png" group-title="FOX Deportes" xm-ott="{ID}" tvg-id="fox.sports.3.co",DEP | FOX SPORTS 3 FHD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/36389.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="espn.ar" tvg-name="DEP | ESPN 1 HD" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",DEP | ESPN 1 HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/219171.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="espn.4.latin.america.mx" tvg-name="DEP | ESPN 4 FHD" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",DEP | ESPN 4 FHD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/224430.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="espn.extra.co" tvg-name="DEP | ESPN 4 HD" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",DEP | ESPN 4 HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/19485.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="espn.deportes.mx" tvg-name="DEP | ESPN DEPORTES SD" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",DEP | ESPN DEPORTES SD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/54094.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | ESPN PREMIUM FHD" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",DEP | ESPN PREMIUM FHD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/276163.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="fox.sports.premium.ar" tvg-name="DEP | ESPN PREMIUM HD" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",DEP | ESPN PREMIUM HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/215252.ts
+#EXTINF:-1 tvg-name="CHI | ESPN 6" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN" xm-ott="{ID}",CHI  ESPN 6
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/588150.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="CHI | ESPN 7" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",CHI | ESPN 7
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/588151.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="USA | ESPN DEPORTES" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",USA | ESPN DEPORTES
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/588126.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="ARG | ESPN 4" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",ARG | ESPN 4
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/588128.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="MEX | ESPN 2 HD" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",MEX | ESPN 2 HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/588130.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="CHI | ESPN PREMIUM" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",CHI | ESPN PREMIUM
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/588152.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="COL | ESPN 7" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",COL | ESPN 7
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/610860.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="COL | ESPN 6" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",COL | ESPN 6
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/610859.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="PER | ESPN 6" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",PER | ESPN 6
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/610865.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="PER | ESPN 7" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",PER | ESPN 7
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/610866.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="PER | ESPN 5" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",PER | ESPN 5
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/610864.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="PER | ESPN 4" tvg-logo="https://bantel.iptvperu.tv/img/channels/logo_1708122217.jpg" group-title="ESPN",PER | ESPN 4
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/610863.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | CLARO SPORTS 2 HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="Claro sports",DEP | CLARO SPORTS 2 HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/469053.ts
+#EXTINF:-1 xm-ott="{ID}" tvg-id="claro.sports.co" tvg-name="DEP | CLARO SPORTS HD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="Claro sports",DEP | CLARO SPORTS HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/164262.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | CLARO SPORTS SD" tvg-logo="https://static.epg.best/co/ClaroSports.co.png" group-title="Claro sports",DEP | CLARO SPORTS SD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/456657.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | DIRECTV SPORTS 1 HD ARG" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports",DEP | DIRECTV SPORTS 1 HD ARG
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/635307.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | DIRECTV SPORTS HD ECU" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports",DEP | DIRECTV SPORTS HD ECU
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/310536.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | DIRECTV SPORTS 1 SD ECU" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports",DEP | DIRECTV SPORTS 1 SD ECU
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/310516.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | DIRECTV SPORTS  2 HD COL" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports",DEP | DIRECTV SPORTS  2 HD COL
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/257326.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | DIRECTV SPORTS + HD" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports",DEP | DIRECTV SPORTS + HD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/518959.ts
+#EXTINF:-1 xm-ott="{ID}"  tvg-name="DEP | DIRECTV SPORTS + SD" tvg-logo="https://jplayerpro.com/img/dspremium.png" group-title="Dsports",DEP | DIRECTV SPORTS + SD
+http://livetv-plus.com:8880/live/12Mapache12/BRCUG/310535.ts
